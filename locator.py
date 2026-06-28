@@ -4,8 +4,8 @@ from discord.ext import commands
 import requests
 
 # Remplacez par votre Token de bot
-TOKEN = 'MTUyMDkwNjIyNjcyNzEyNTEzNA.G-TaNi.VNQXhq0v0HCdikxdUJKWnSbS61BTxz9148F9yw'
-WEBHOOK_URL = 'https://discord.com/api/webhooks/1520876972773867730/NzncDFJGVJkV4p54Uh9GOhD3fMAN3NqWfYRDIV6WhEBkDZ52ZeuR4vY8PkjEd2s6ZdE6'
+TOKEN = ''
+WEBHOOK_URL = ''
 
 class MyBot(commands.Bot):
     def __init__(self):
